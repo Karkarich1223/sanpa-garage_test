@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .form-container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            width: 400px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        input, button {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 16px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        .checkbox {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 10px 0;
+        }
+        .checkbox input {
+            width: auto;
+            margin: 0;
+        }
+        label {
+            font-weight: 500;
+        }
+        .error {
+            color: red;
+            font-size: 12px;
+            margin-top: -10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Регистрация в Premium Auto Parts</h2>
+        <form action="#" method="post" onsubmit="return validateForm()">
+            <label>Фамилия *</label>
+            <input type="text" id="surname" required>
+
+            <label>Имя *</label>
+            <input type="text" id="name" required>
+
+            <label>Логин *</label>
+            <input type="text" id="login" required>
+
+            <label>E-mail *</label>
+            <input type="email" id="email" required>
+
+            <label>Пароль *</label>
+            <input type="password" id="password" required>
+
+            <label>Повтор пароля *</label>
+            <input type="password" id="confirm_password" required>
+            <div id="passError" class="error"></div>
+
+            <div class="checkbox">
+                <input type="checkbox" id="consent" required>
+                <label>Согласие на обработку персональных данных</label>
+            </div>
+
+            <button type="submit">Зарегистрироваться</button>
+        </form>
+    </div>
+
+    <script>
+        function validateForm() {
+            let pass = document.getElementById("password").value;
+            let confirm = document.getElementById("confirm_password").value;
+            if (pass !== confirm) {
+                document.getElementById("passError").innerText = "Пароли не совпадают!";
+                return false;
+            }
+            if (pass.length < 6) {
+                document.getElementById("passError").innerText = "Пароль должен быть не менее 6 символов";
+                return false;
+            }
+            alert("Регистрация успешна! (демо-режим)");
+            return true;
+        }
+    </script>
+</body>
+</html>

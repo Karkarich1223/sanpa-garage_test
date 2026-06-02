@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+            margin: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #ff0000;
+            color: white;
+            font-size: 18px;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        img {
+            max-width: 80px;
+            border-radius: 8px;
+        }
+        .price {
+            font-weight: bold;
+            color: #b8860b;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Каталог товаров премиум-класса</h2>
+    <table>
+        <tr>
+            <th>Изображение</th>
+            <th>Наименование</th>
+            <th>Артикул</th>
+            <th>Цена, ₽</th>
+            <th>Совместимость</th>
+        </tr>
+        <tr>
+            <td><img src="https://image-optimizer.autorus.ru/photos/b/10/c7/71/10c77169-e7b6-4e68-91fc-b5c09e7998a3.jpeg" alt="Тормозные диски"></td>
+            <td>Тормозные диски Brembo</td>
+            <td>BR-9885-X</td>
+            <td class="price">24 900</td>
+            <td>BMW 5/G30, Audi A6</td>
+        </tr>
+        <tr>
+            <td><img src="https://avatars.mds.yandex.net/i?id=36c30ec7053426b6be9d9718916dc114_l-4688954-images-thumbs&n=13" alt="Диски BBS"></td>
+            <td>Кованые диски BBS FI-R</td>
+            <td>BBS-FIR20</td>
+            <td class="price">189 000</td>
+            <td>Porsche 911, Mercedes-AMG GT</td>
+        </tr>
+        <tr>
+            <td><img src="https://avatars.mds.yandex.net/i?id=2c8bfb95f669d2addfec95881f48acca97cb402f-7564382-images-thumbs&n=13" alt="Фары"></td>
+            <td>Матричные фары Hella</td>
+            <td>HEL-MATRIX</td>
+            <td class="price">67 500</td>
+            <td>Audi Q8, Mercedes S-Class</td>
+        </tr>
+        <tr>
+            <td><img src="https://main-cdn.sbermegamarket.ru/big2/hlr-system/-4/86/91/17/92/83/1/100027066130b0.jpg" alt="Воздушный фильтр"></td>
+            <td>Спортивный фильтр K&N</td>
+            <td>KN-33-2970</td>
+            <td class="price">12 300</td>
+            <td>BMW M3/M4, Porsche Cayenne</td>
+        </tr>
+    </table>
+    <p><a href="main.html" target="main">← Назад на главную</a></p>
+</body>
+</html>
